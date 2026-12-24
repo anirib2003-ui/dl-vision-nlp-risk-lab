@@ -25,6 +25,8 @@ dl-vision-nlp-risk-lab/
 ├── mlflow.db                         # Tracking MLflow local (4 expériences)
 ├── requirements.txt
 └── README.md
+```
+
 ---
 
 ## Aperçu visuel des résultats
