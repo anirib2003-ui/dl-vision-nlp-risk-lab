@@ -1,0 +1,7 @@
+model,split,mae_m_mad,rmse_m_mad,tail_mae_m_mad,eom_mae_m_mad,pinball_mean,picp_80_pct,mpiw_80_m_mad,winkler_80
+Diagnostic_Shuffle_GRU,RANDOM_SHUFFLE_LEAK,56.96,76.14,112.54,68.33,18.75,81.43,199.17,277.72
+Baseline_SeasonalNaive5,TEMPORAL_OOT,84.31,110.11,153.35,88.32,27.59,84.36,313.99,406.09
+Baseline_LagRidge,TEMPORAL_OOT,51.29,65.86,95.16,60.46,16.85,88.27,210.95,249.13
+Baseline_XGB_Quantile,TEMPORAL_OOT,52.74,68.26,111.25,64.08,16.77,77.2,168.75,239.46
+PyTorch_GRU_Raw,TEMPORAL_OOT,51.26,66.44,100.67,60.61,16.28,83.06,180.82,232.1
+PyTorch_GRU_CQR,TEMPORAL_OOT,51.26,66.44,100.67,60.61,16.43,86.32,199.97,236.67

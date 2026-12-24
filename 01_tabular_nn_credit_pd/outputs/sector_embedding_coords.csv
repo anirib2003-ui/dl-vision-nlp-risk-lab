@@ -1,0 +1,10 @@
+sector,pc1,pc2,train_default_rate,train_count
+Agroalimentaire,-2.3278,0.4359,0.0499,821
+BTP,-1.4293,-0.2138,0.1524,794
+Commerce,0.3608,-0.7417,0.0561,1070
+IT_Services,1.0731,1.3422,0.0456,482
+Immobilier,1.2718,-2.1864,0.1419,578
+Industrie,0.9642,-0.9224,0.0517,619
+Textile,-1.0926,0.4012,0.0878,444
+Tourisme,1.598,2.1987,0.0752,479
+Transport,-0.4181,-0.3137,0.059,593

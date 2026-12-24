@@ -1,0 +1,5 @@
+model,roc_auc,pr_auc,recall_at_10fpr,recall_at_20fpr,f1_val_thr,val_thr,brier_score
+Baseline_LogReg_GlobalELA,0.4887,0.3535,0.0865,0.1923,0.521,0.311,0.23034
+Baseline_XGB_SpatialELA,0.6818,0.5402,0.3077,0.4615,0.546,0.26,0.20735
+PyTorch_SmallCNN_Scratch,0.7739,0.7737,0.5865,0.625,0.6195,0.491,0.20527
+PyTorch_MobileNetV3_TL,0.9807,0.9766,0.9423,0.9712,0.9275,0.001,0.17656

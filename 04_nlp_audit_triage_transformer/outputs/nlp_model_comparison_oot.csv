@@ -1,0 +1,4 @@
+model,accuracy,macro_f1,weighted_f1,fraud_recall,log_loss
+Baseline_TFIDF_LogReg,1.0,1.0,1.0,1.0,0.0852
+Baseline_TFIDF_XGBoost,1.0,1.0,1.0,1.0,0.0092
+PyTorch_AuditTransformer,1.0,1.0,1.0,1.0,0.0003

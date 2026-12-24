@@ -1,0 +1,14 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+numpy
+pandas
+scikit-learn
+xgboost
+matplotlib
+pillow
+mlflow
+shap
+transformers
+datasets
+accelerate

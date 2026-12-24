@@ -1,0 +1,30 @@
+# Python & virtual environment
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# MLflow local tracking
+mlflow.db
+mlartifacts/
+mlruns/
+
+# Model weights & checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.joblib
+
+# Raw generated image dumps & Hugging Face cache
+03_vision_doc_audit_cnn/data/raw/images/
+hf_cache/
+.cache/
+
+# OS / IDE noise
+.DS_Store
+Thumbs.db
+.vscode/
